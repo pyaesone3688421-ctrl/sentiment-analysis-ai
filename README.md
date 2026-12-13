@@ -13,4 +13,4 @@ An end-to-end Deep Learning Natural Language Processing (NLP) project built and 
 2. Start the API server:
    `python api_server.py`
 3. Test with curl:
-   `curl -X POST http://127.0.0 -H "Content-Type: application/json" -d '{"text": "love great movie"}'`
+   `curl -X POST http://127.0.0.1:5000/predict -H "Content-Type: application/json" -d '{"text": "love great movie"}'`
